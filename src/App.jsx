@@ -1,9 +1,10 @@
-import NavBar from "#components/NavBar.jsx";
+import { Navbar, Welcome } from "#components";
 
 const App = () => {
   return (
       <main>
-        <NavBar />
+        <Navbar />
+          <Welcome />
       </main>
   );
 };
