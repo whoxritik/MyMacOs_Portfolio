@@ -55,7 +55,7 @@ const Dock = () => {
         };
     }, []);
 
-    const toggleApp = (app) => {
+    const toggleApp = () => {
         // TODO Implement Open Window Logic
     };
 
